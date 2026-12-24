@@ -36,9 +36,6 @@ if (isValid)
     //========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedValue;
 
-    // ========== REPORT ==========
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
     // ========== COMMISSION RATE ==========
     decimal targetAchievement = netSales / monthlyTarget * 100;
     decimal commissionRate = 0m;
@@ -60,10 +57,19 @@ if (isValid)
         commissionRate = 0.08m;
     }
     decimal commission = netSales * commissionRate;
+    // ========== RETURN RATE PENALTY ==========
+    decimal returnRate = returnedValue / grossSales * 100;
+    decimal commissionDeduction = 0m;
+    if (returnRate > 10)
+    {
+        commissionDeduction = commission * .5m;
+    }
+    decimal finalDeduction = commission - commissionDeduction;
     //   return rate + penalty(T4)
     //bonus + final compensation(T5)
-    //========== REPORT ==========
-    //all the Console.WriteLine lines
+    // ========== REPORT ==========
+    Console.WriteLine(employeeName);
+    Console.WriteLine(netSales);
 }
 else
 {
