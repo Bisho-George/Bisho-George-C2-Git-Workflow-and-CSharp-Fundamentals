@@ -1,4 +1,6 @@
 ﻿// ========== EMPLOYEE DATA ==========
+using System.Net.NetworkInformation;
+
 string employeeName = "Mona Adel";
 decimal basicSalary, grossSales, returnedValue, monthlyTarget;
  basicSalary = 8000m;
@@ -80,6 +82,25 @@ if (isValid)
     }
     // ========== COMPENSATION ==========
     decimal compensation = basicSalary + finalCommission + bonus;
+    // ========== PERFORMANCE STATUS ==========
+    string performanceStatus;
+
+    if (targetAchievement >= 150)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
     // ========== REPORT ==========
     Console.WriteLine("==================================================\n\tMONTHLY SALES COMPENSATION REPORT\n==================================================");
     Console.WriteLine($"Employee Name\t\t:{employeeName}");
@@ -97,6 +118,7 @@ if (isValid)
     Console.WriteLine($"Final Deduction\t\t:{finalCommission:N2} EGP");
     Console.WriteLine($"Bonus\t\t:{bonus:N2} EGP");
     Console.WriteLine($"Total Compensation\t\t:{compensation:N2} EGP");
+    Console.WriteLine($"Performance Status\t\t: {performanceStatus}");
 }
 else
 {
