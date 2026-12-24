@@ -103,22 +103,22 @@ if (isValid)
     }
     // ========== REPORT ==========
     Console.WriteLine("==================================================\n\tMONTHLY SALES COMPENSATION REPORT\n==================================================");
-    Console.WriteLine($"Employee Name\t\t:{employeeName}");
-    Console.WriteLine($"Basic Salary\t\t:{basicSalary:N2} EGP");
+    Console.WriteLine($"{"Employee Name", -21}:{employeeName}");
+    Console.WriteLine($"{"Basic Salary", -21}:{basicSalary:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
-    Console.WriteLine($"Gross Sales\t\t:{grossSales:N2} EGP");
-    Console.WriteLine($"Returned Value\t\t:{returnedValue:N2} EGP");
-    Console.WriteLine($"Net Sales\t\t:{netSales:N2} EGP");
-    Console.WriteLine($"Monthly Target\t\t:{monthlyTarget:N2} EGP");
-    Console.WriteLine($"Target Achievement\t\t:{targetAchievement:F2}%");
-    Console.WriteLine($"Return Rate\t\t:{returnRate:F2}%");
-    Console.WriteLine($"Commission Rate\t\t:{commissionRate:P2}");
-    Console.WriteLine($"Original Commission\t\t:{commission:N2} EGP");
-    Console.WriteLine($"Commission Deduction\t\t:{commissionDeduction:N2} EGP");
-    Console.WriteLine($"Final Deduction\t\t:{finalCommission:N2} EGP");
-    Console.WriteLine($"Bonus\t\t:{bonus:N2} EGP");
-    Console.WriteLine($"Total Compensation\t\t:{compensation:N2} EGP");
-    Console.WriteLine($"Performance Status\t\t: {performanceStatus}");
+    Console.WriteLine($"{"Gross Sales", -21}:{grossSales:N2} EGP");
+    Console.WriteLine($"{"Returned Value", -21}:{returnedValue:N2} EGP");
+    Console.WriteLine($"{"Net Sales", -21}:{netSales:N2} EGP");
+    Console.WriteLine($"{"Monthly Target", -21}:{monthlyTarget:N2} EGP");
+    Console.WriteLine($"{"Target Achievement", -21}:{targetAchievement:F2}%");
+    Console.WriteLine($"{"Return Rate", -21}:{returnRate:F2}%");
+    Console.WriteLine($"{"Commission Rate", -21}:{commissionRate:P2}");
+    Console.WriteLine($"{"Original Commission", -21}:{commission:N2} EGP");
+    Console.WriteLine($"{"Commission Deduction", -21}:{commissionDeduction:N2} EGP");
+    Console.WriteLine($"{"Final Deduction", -21}:{finalCommission:N2} EGP");
+    Console.WriteLine($"{"Bonus", -21}:{bonus:N2} EGP");
+    Console.WriteLine($"{"Total Compensation", -21}:{compensation:N2} EGP");
+    Console.WriteLine($"{"Performance Status", -21}: {performanceStatus}");
 }
 else
 {
