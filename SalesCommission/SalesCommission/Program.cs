@@ -68,8 +68,10 @@ if (isValid)
     //   return rate + penalty(T4)
     //bonus + final compensation(T5)
     // ========== REPORT ==========
-    Console.WriteLine(employeeName);
-    Console.WriteLine(netSales);
+    Console.WriteLine("==================================================\n\tMONTHLY SALES COMPENSATION REPORT\n==================================================");
+    Console.WriteLine($"Employee Name\t\t:{employeeName}");
+    Console.WriteLine($"Basic Salary\t\t:{basicSalary:N2} EGP");
+    Console.WriteLine("--------------------------------------------------");
 }
 else
 {
