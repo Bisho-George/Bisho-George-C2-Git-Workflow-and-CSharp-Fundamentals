@@ -23,6 +23,12 @@ else if (returnedValue < 0)
     isValid = false;
     errorMessage = "Returned value cannot be negative.";
 }
+else if (monthlyTarget < 0)
+{
+    isValid = false;
+    errorMessage = "Monthly target cannot be negative.";
+}
+
 
 // the checks (Task 2)
 if (isValid)
