@@ -1,5 +1,5 @@
 ﻿// ========== EMPLOYEE DATA ==========
-string employeeName = "John Doe";
+string employeeName = "Mona Adel";
 decimal basicSalary, grossSales, returnedValue, monthlyTarget;
  basicSalary = 8000m;
  grossSales = 210000m;
