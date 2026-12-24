@@ -9,6 +9,20 @@ decimal basicSalary, grossSales, returnedValue, monthlyTarget;
 // ========== VALIDATION ==========
 bool isValid = true;
 string errorMessage = "";
+if (basicSalary < 0) 
+{
+    isValid = false;
+    errorMessage = "Basic salary cannot be negative.";
+} else if (grossSales < 0)
+{
+    isValid = false;
+    errorMessage = "Gross sales cannot be negative.";
+}
+else if (returnedValue < 0)
+{
+    isValid = false;
+    errorMessage = "Returned value cannot be negative.";
+}
 
 // the checks (Task 2)
 if (isValid)
