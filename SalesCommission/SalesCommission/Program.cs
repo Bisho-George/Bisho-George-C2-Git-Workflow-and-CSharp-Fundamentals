@@ -81,7 +81,7 @@ if (isValid)
     // ========== COMPENSATION ==========
     decimal compensation = basicSalary + finalCommission + bonus;
     // ========== REPORT ==========
-    Console.WriteLine("==================================================\n\tMONTHLY COMPENSATION REPORT\n==================================================");
+    Console.WriteLine("==================================================\n\tSALES COMMISSION REPORT\n==================================================");
     Console.WriteLine($"Employee Name\t\t:{employeeName}");
     Console.WriteLine($"Basic Salary\t\t:{basicSalary:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
