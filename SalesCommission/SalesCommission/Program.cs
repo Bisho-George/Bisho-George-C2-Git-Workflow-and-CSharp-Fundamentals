@@ -21,6 +21,25 @@ if (isValid)
     Console.WriteLine(netSales);
     // ========== COMMISSION RATE ==========
     decimal targetAchievement = netSales / monthlyTarget * 100;
+    decimal commissionRate = 0m;
+    if (targetAchievement < 50)
+    {
+
+        commissionRate = 0m;
+    }
+    else if (targetAchievement >= 50 && targetAchievement < 100)
+    {
+        commissionRate = .02m;
+    }
+    else if (targetAchievement >= 100 && targetAchievement < 150)
+    {
+        commissionRate = 0.05m;
+    }
+    else if (targetAchievement >= 150)
+    {
+        commissionRate = 0.08m;
+    }
+    decimal commission = netSales * commissionRate;
     //   return rate + penalty(T4)
     //bonus + final compensation(T5)
     //========== REPORT ==========
