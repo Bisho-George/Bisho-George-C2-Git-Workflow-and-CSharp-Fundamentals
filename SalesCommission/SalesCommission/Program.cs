@@ -68,9 +68,18 @@ if (isValid)
     {
         commissionDeduction = commission * .5m;
     }
-    decimal finalDeduction = commission - commissionDeduction;
-    //   return rate + penalty(T4)
-    //bonus + final compensation(T5)
+    decimal finalCommission = commission - commissionDeduction;
+    // ========== BONUS ==========
+    decimal bonus = 0m;
+    if (targetAchievement >= 150 && returnRate <= 5)
+    {
+        bonus = 2000m;
+    } else
+    {
+        bonus = 0m;
+    }
+    // ========== COMPENSATION ==========
+    decimal compensation = basicSalary + finalCommission + bonus;
     // ========== REPORT ==========
     Console.WriteLine("==================================================\n\tMONTHLY SALES COMPENSATION REPORT\n==================================================");
     Console.WriteLine($"Employee Name\t\t:{employeeName}");
@@ -85,7 +94,9 @@ if (isValid)
     Console.WriteLine($"Commission Rate\t\t:{commissionRate:P2}");
     Console.WriteLine($"Original Commission\t\t:{commission:N2} EGP");
     Console.WriteLine($"Commission Deduction\t\t:{commissionDeduction:N2} EGP");
-    Console.WriteLine($"Final Deduction\t\t:{finalDeduction:N2} EGP");
+    Console.WriteLine($"Final Deduction\t\t:{finalCommission:N2} EGP");
+    Console.WriteLine($"Bonus\t\t:{bonus:N2} EGP");
+    Console.WriteLine($"Total Compensation\t\t:{compensation:N2} EGP");
 }
 else
 {
