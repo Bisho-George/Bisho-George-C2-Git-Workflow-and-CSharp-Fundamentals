@@ -19,7 +19,8 @@ if (isValid)
     // ========== REPORT ==========
     Console.WriteLine(employeeName);
     Console.WriteLine(netSales);
-
+    // ========== COMMISSION RATE ==========
+    decimal targetAchievement = netSales / monthlyTarget * 100;
     //   return rate + penalty(T4)
     //bonus + final compensation(T5)
     //========== REPORT ==========
