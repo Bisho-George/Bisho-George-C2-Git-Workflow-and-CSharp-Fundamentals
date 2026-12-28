@@ -119,7 +119,7 @@ if (isValid)
     Console.WriteLine($"{"Commission Rate", -21}:{commissionRate:P2}");
     Console.WriteLine($"{"Original Commission", -21}:{commission:N2} EGP");
     Console.WriteLine($"{"Commission Deduction", -21}:{commissionDeduction:N2} EGP");
-    Console.WriteLine($"{"Final Deduction", -21}:{finalCommission:N2} EGP");
+    Console.WriteLine($"{"Final Commission", -21}:{finalCommission:N2} EGP");
     Console.WriteLine($"{"Bonus", -21}:{bonus:N2} EGP");
     Console.WriteLine($"{"Total Compensation", -21}:{compensation:N2} EGP");
     Console.WriteLine($"{"Performance Status", -21}: {performanceStatus}");
