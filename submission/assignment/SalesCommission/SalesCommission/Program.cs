@@ -1,5 +1,4 @@
 ﻿// ========== EMPLOYEE DATA ==========
-using System.Net.NetworkInformation;
 
 string employeeName = "Mona Adel";
 decimal basicSalary, grossSales, returnedValue, monthlyTarget;
@@ -25,10 +24,15 @@ else if (returnedValue < 0)
     isValid = false;
     errorMessage = "Returned value cannot be negative.";
 }
-else if (monthlyTarget < 0)
+else if (monthlyTarget <= 0)
 {
     isValid = false;
     errorMessage = "Monthly target cannot be negative.";
+}
+if (returnedValue > grossSales)
+{
+    isValid = false;
+    errorMessage = "Returned value cannot be greater than gross sales.";
 }
 
 
