@@ -46,22 +46,14 @@ if (isValid)
     decimal targetAchievement = netSales / monthlyTarget * 100;
     decimal commissionRate = 0m;
     if (targetAchievement < 50)
-    {
-
         commissionRate = 0m;
-    }
-    else if (targetAchievement >= 50 && targetAchievement < 100)
-    {
-        commissionRate = .02m;
-    }
-    else if (targetAchievement >= 100 && targetAchievement < 150)
-    {
+    else if (targetAchievement < 100)   
+        commissionRate = 0.02m;
+    else if (targetAchievement < 150)
         commissionRate = 0.05m;
-    }
-    else if (targetAchievement >= 150)
-    {
+    else 
         commissionRate = 0.08m;
-    }
+
     decimal commission = netSales * commissionRate;
     // ========== RETURN RATE PENALTY ==========
     decimal returnRate = 0m;
@@ -80,9 +72,6 @@ if (isValid)
     if (targetAchievement >= 150 && returnRate <= 5)
     {
         bonus = 2000m;
-    } else
-    {
-        bonus = 0m;
     }
     // ========== COMPENSATION ==========
     decimal compensation = basicSalary + finalCommission + bonus;
