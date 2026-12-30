@@ -96,7 +96,7 @@ if (isValid)
         performanceStatus = "Needs Improvement";
     }
     // ========== REPORT ==========
-    Console.WriteLine("==================================================\n\tMONTHLY SALES COMPENSATION REPORT\n==================================================");
+    Console.WriteLine("==================================================\n\tMONTHLY COMPENSATION REPORT\n==================================================");
     Console.WriteLine($"{"Employee Name",-21}:{employeeName}");
     Console.WriteLine($"{"Basic Salary",-21}:{basicSalary:N2} EGP");
     Console.WriteLine("--------------------------------------------------");
